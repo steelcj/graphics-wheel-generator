@@ -10,9 +10,7 @@ The graphic wheel generator is able to create multilingual "wheels" as SVG files
 
 An initial working experiment. 
 
-Functional be would need additional graphics and text alignment work, change angled section borders to spoke and so on.
-
-allowed me to understand the issues at hand.
+Functional, would need additional graphics work change angle borders to spokes and so on.
 
 ```bash
 python generator.py --lang en --output emotion_wheel.svg
