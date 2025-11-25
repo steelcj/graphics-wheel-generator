@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+  <rect x="0" y="0" width="1200" height="1200" fill="#ffffff" />
+  <circle cx="600" cy="600" r="3" fill="#000000" />
+  <path id="ewheel--shape--wedge--r1--s0" d="M 603.490 400.030 A 200.000 200.000 0 0 1 738.932 456.132 L 600.000 600.000 A 0.000 0.000 0 0 0 600.000 600.000 Z" fill="#FFD37F" stroke="#000000" stroke-width="1.0" />
+  <text id="ewheel--label--inner--r1--s0" x="645.922" y="489.134" text-anchor="middle" dominant-baseline="middle" fill="#000000" font-size="32">Joy</text>
+  <path id="ewheel--shape--wedge--r2--s0" d="M 606.283 240.055 A 360.000 360.000 0 0 1 850.077 341.038 L 745.878 448.939 A 210.000 210.000 0 0 0 603.665 390.032 Z" fill="#FFE5B8" stroke="#000000" stroke-width="1.0" />
+  <text id="ewheel--label--inner--r2--s0" x="709.065" y="336.694" text-anchor="middle" dominant-baseline="middle" fill="#000000" font-size="22">Serenity</text>
+  <path id="ewheel--shape--wedge--r3--s0" d="M 609.075 80.079 A 520.000 520.000 0 0 1 961.222 225.943 L 857.024 333.844 A 370.000 370.000 0 0 0 606.457 230.056 Z" fill="#FFF4DD" stroke="#000000" stroke-width="1.0" />
+  <text id="ewheel--label--inner--r3--s0" x="774.121" y="179.635" text-anchor="middle" dominant-baseline="middle" fill="#000000" font-size="18">Contentment</text>
+  <path id="ewheel--shape--wedge--r1--s1" d="M 743.868 461.068 A 200.000 200.000 0 0 1 799.970 596.510 L 600.000 600.000 A 0.000 0.000 0 0 0 600.000 600.000 Z" fill="#FFB84D" stroke="#000000" stroke-width="1.0" />
+  <text id="ewheel--label--inner--r1--s1" x="710.866" y="554.078" text-anchor="middle" dominant-baseline="middle" fill="#000000" font-size="32">Trust</text>
+  <path id="ewheel--shape--wedge--r2--s1" d="M 858.962 349.923 A 360.000 360.000 0 0 1 959.945 593.717 L 809.968 596.335 A 210.000 210.000 0 0 0 751.061 454.122 Z" fill="#FFD399" stroke="#000000" stroke-width="1.0" />
+  <text id="ewheel--label--inner--r2--s1" x="863.306" y="490.935" text-anchor="middle" dominant-baseline="middle" fill="#000000" font-size="22">Affection</text>
+  <path id="ewheel--shape--wedge--r3--s1" d="M 974.057 238.778 A 520.000 520.000 0 0 1 1119.921 590.925 L 969.944 593.543 A 370.000 370.000 0 0 0 866.156 342.976 Z" fill="#FFE8CC" stroke="#000000" stroke-width="1.0" />
+  <text id="ewheel--label--inner--r3--s1" x="1020.365" y="425.879" text-anchor="middle" dominant-baseline="middle" fill="#000000" font-size="18">Warmth</text>
+  <path id="ewheel--shape--wedge--r1--s2" d="M 799.970 603.490 A 200.000 200.000 0 0 1 743.868 738.932 L 600.000 600.000 A 0.000 0.000 0 0 0 600.000 600.000 Z" fill="#FF9A3D" stroke="#000000" stroke-width="1.0" />
+  <text id="ewheel--label--inner--r1--s2" x="710.866" y="645.922" text-anchor="middle" dominant-baseline="middle" fill="#000000" font-size="32">Fear</text>
+  <path id="ewheel--shape--wedge--r2--s2" d="M 959.945 606.283 A 360.000 360.000 0 0 1 858.962 850.077 L 751.061 745.878 A 210.000 210.000 0 0 0 809.968 603.665 Z" fill="#FFB37D" stroke="#000000" stroke-width="1.0" />
+  <text id="ewheel--label--inner--r2--s2" x="863.306" y="709.065" text-anchor="middle" dominant-baseline="middle" fill="#000000" font-size="22">Apprehension</text>
+  <path id="ewheel--shape--wedge--r3--s2" d="M 1119.921 609.075 A 520.000 520.000 0 0 1 974.057 961.222 L 866.156 857.024 A 370.000 370.000 0 0 0 969.944 606.457 Z" fill="#FFD8C2" stroke="#000000" stroke-width="1.0" />
+  <text id="ewheel--label--inner--r3--s2" x="1020.365" y="774.121" text-anchor="middle" dominant-baseline="middle" fill="#000000" font-size="18">Unease</text>
+  <path id="ewheel--shape--wedge--r1--s3" d="M 738.932 743.868 A 200.000 200.000 0 0 1 603.490 799.970 L 600.000 600.000 A 0.000 0.000 0 0 0 600.000 600.000 Z" fill="#FF8542" stroke="#000000" stroke-width="1.0" />
+  <text id="ewheel--label--inner--r1--s3" x="645.922" y="710.866" text-anchor="middle" dominant-baseline="middle" fill="#000000" font-size="32">Surprise</text>
+  <path id="ewheel--shape--wedge--r2--s3" d="M 850.077 858.962 A 360.000 360.000 0 0 1 606.283 959.945 L 603.665 809.968 A 210.000 210.000 0 0 0 745.878 751.061 Z" fill="#FFA287" stroke="#000000" stroke-width="1.0" />
+  <text id="ewheel--label--inner--r2--s3" x="709.065" y="863.306" text-anchor="middle" dominant-baseline="middle" fill="#000000" font-size="22">Curiosity</text>
+  <path id="ewheel--shape--wedge--r3--s3" d="M 961.222 974.057 A 520.000 520.000 0 0 1 609.075 1119.921 L 606.457 969.944 A 370.000 370.000 0 0 0 857.024 866.156 Z" fill="#FFC6CC" stroke="#000000" stroke-width="1.0" />
+  <text id="ewheel--label--inner--r3--s3" x="774.121" y="1020.365" text-anchor="middle" dominant-baseline="middle" fill="#000000" font-size="18">Amazement</text>
+  <path id="ewheel--shape--wedge--r1--s4" d="M 596.510 799.970 A 200.000 200.000 0 0 1 461.068 743.868 L 600.000 600.000 A 0.000 0.000 0 0 0 600.000 600.000 Z" fill="#FF7077" stroke="#000000" stroke-width="1.0" />
+  <text id="ewheel--label--inner--r1--s4" x="554.078" y="710.866" text-anchor="middle" dominant-baseline="middle" fill="#000000" font-size="32">Sadness</text>
+  <path id="ewheel--shape--wedge--r2--s4" d="M 593.717 959.945 A 360.000 360.000 0 0 1 349.923 858.962 L 454.122 751.061 A 210.000 210.000 0 0 0 596.335 809.968 Z" fill="#FF94A8" stroke="#000000" stroke-width="1.0" />
+  <text id="ewheel--label--inner--r2--s4" x="490.935" y="863.306" text-anchor="middle" dominant-baseline="middle" fill="#000000" font-size="22">Pensiveness</text>
+  <path id="ewheel--shape--wedge--r3--s4" d="M 590.925 1119.921 A 520.000 520.000 0 0 1 238.778 974.057 L 342.976 866.156 A 370.000 370.000 0 0 0 593.543 969.944 Z" fill="#FFBDD5" stroke="#000000" stroke-width="1.0" />
+  <text id="ewheel--label--inner--r3--s4" x="425.879" y="1020.365" text-anchor="middle" dominant-baseline="middle" fill="#000000" font-size="18">Melancholy</text>
+  <path id="ewheel--shape--wedge--r1--s5" d="M 456.132 738.932 A 200.000 200.000 0 0 1 400.030 603.490 L 600.000 600.000 A 0.000 0.000 0 0 0 600.000 600.000 Z" fill="#FF8AB3" stroke="#000000" stroke-width="1.0" />
+  <text id="ewheel--label--inner--r1--s5" x="489.134" y="645.922" text-anchor="middle" dominant-baseline="middle" fill="#000000" font-size="32">Disgust</text>
+  <path id="ewheel--shape--wedge--r2--s5" d="M 341.038 850.077 A 360.000 360.000 0 0 1 240.055 606.283 L 390.032 603.665 A 210.000 210.000 0 0 0 448.939 745.878 Z" fill="#FF9ECC" stroke="#000000" stroke-width="1.0" />
+  <text id="ewheel--label--inner--r2--s5" x="336.694" y="709.065" text-anchor="middle" dominant-baseline="middle" fill="#000000" font-size="22">Revulsion</text>
+  <path id="ewheel--shape--wedge--r3--s5" d="M 225.943 961.222 A 520.000 520.000 0 0 1 80.079 609.075 L 230.056 606.457 A 370.000 370.000 0 0 0 333.844 857.024 Z" fill="#FFC3E6" stroke="#000000" stroke-width="1.0" />
+  <text id="ewheel--label--inner--r3--s5" x="179.635" y="774.121" text-anchor="middle" dominant-baseline="middle" fill="#000000" font-size="18">Aversion</text>
+  <path id="ewheel--shape--wedge--r1--s6" d="M 400.030 596.510 A 200.000 200.000 0 0 1 456.132 461.068 L 600.000 600.000 A 0.000 0.000 0 0 0 600.000 600.000 Z" fill="#DDAAFF" stroke="#000000" stroke-width="1.0" />
+  <text id="ewheel--label--inner--r1--s6" x="489.134" y="554.078" text-anchor="middle" dominant-baseline="middle" fill="#000000" font-size="32">Anger</text>
+  <path id="ewheel--shape--wedge--r2--s6" d="M 240.055 593.717 A 360.000 360.000 0 0 1 341.038 349.923 L 448.939 454.122 A 210.000 210.000 0 0 0 390.032 596.335 Z" fill="#E5C4FF" stroke="#000000" stroke-width="1.0" />
+  <text id="ewheel--label--inner--r2--s6" x="336.694" y="490.935" text-anchor="middle" dominant-baseline="middle" fill="#000000" font-size="22">Frustration</text>
+  <path id="ewheel--shape--wedge--r3--s6" d="M 80.079 590.925 A 520.000 520.000 0 0 1 225.943 238.778 L 333.844 342.976 A 370.000 370.000 0 0 0 230.056 593.543 Z" fill="#F0DDFF" stroke="#000000" stroke-width="1.0" />
+  <text id="ewheel--label--inner--r3--s6" x="179.635" y="425.879" text-anchor="middle" dominant-baseline="middle" fill="#000000" font-size="18">Rage</text>
+  <path id="ewheel--shape--wedge--r1--s7" d="M 461.068 456.132 A 200.000 200.000 0 0 1 596.510 400.030 L 600.000 600.000 A 0.000 0.000 0 0 0 600.000 600.000 Z" fill="#9DC6FF" stroke="#000000" stroke-width="1.0" />
+  <text id="ewheel--label--inner--r1--s7" x="554.078" y="489.134" text-anchor="middle" dominant-baseline="middle" fill="#000000" font-size="32">Anticipation</text>
+  <path id="ewheel--shape--wedge--r2--s7" d="M 349.923 341.038 A 360.000 360.000 0 0 1 593.717 240.055 L 596.335 390.032 A 210.000 210.000 0 0 0 454.122 448.939 Z" fill="#B8D9FF" stroke="#000000" stroke-width="1.0" />
+  <text id="ewheel--label--inner--r2--s7" x="490.935" y="336.694" text-anchor="middle" dominant-baseline="middle" fill="#000000" font-size="22">Interest</text>
+  <path id="ewheel--shape--wedge--r3--s7" d="M 238.778 225.943 A 520.000 520.000 0 0 1 590.925 80.079 L 593.543 230.056 A 370.000 370.000 0 0 0 342.976 333.844 Z" fill="#D1E6FF" stroke="#000000" stroke-width="1.0" />
+  <text id="ewheel--label--inner--r3--s7" x="425.879" y="179.635" text-anchor="middle" dominant-baseline="middle" fill="#000000" font-size="18">Eagerness</text>
+</svg>

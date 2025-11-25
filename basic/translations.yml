@@ -1,0 +1,116 @@
+translations:
+  version: "0.1.0"
+  description: "Text labels for Emotion Wheel segments."
+
+  languages:
+    - en
+    - fr
+    - es
+
+  options:
+    text_transform_primary: "capitalize"
+    text_transform_secondary: "capitalize"
+    text_transform_tertiary: "capitalize"
+
+  segments:
+    # PRIMARY
+    seg_0_primary_label:
+      en: "Joy"
+      fr: "Joie"
+      es: "Alegría"
+    seg_1_primary_label:
+      en: "Trust"
+      fr: "Confiance"
+      es: "Confianza"
+    seg_2_primary_label:
+      en: "Fear"
+      fr: "Peur"
+      es: "Miedo"
+    seg_3_primary_label:
+      en: "Surprise"
+      fr: "Surprise"
+      es: "Sorpresa"
+    seg_4_primary_label:
+      en: "Sadness"
+      fr: "Tristesse"
+      es: "Tristeza"
+    seg_5_primary_label:
+      en: "Disgust"
+      fr: "Dégoût"
+      es: "Asco"
+    seg_6_primary_label:
+      en: "Anger"
+      fr: "Colère"
+      es: "Ira"
+    seg_7_primary_label:
+      en: "Anticipation"
+      fr: "Anticipation"
+      es: "Anticipación"
+
+    # SECONDARY (first-pass)
+    seg_0_secondary_label:
+      en: "Serenity"
+      fr: "Sérénité"
+      es: "Serenidad"
+    seg_1_secondary_label:
+      en: "Affection"
+      fr: "Affection"
+      es: "Afecto"
+    seg_2_secondary_label:
+      en: "Apprehension"
+      fr: "Appréhension"
+      es: "Aprensión"
+    seg_3_secondary_label:
+      en: "Curiosity"
+      fr: "Curiosité"
+      es: "Curiosidad"
+    seg_4_secondary_label:
+      en: "Pensiveness"
+      fr: "Réflexion"
+      es: "Reflexión"
+    seg_5_secondary_label:
+      en: "Revulsion"
+      fr: "Répulsion"
+      es: "Repulsión"
+    seg_6_secondary_label:
+      en: "Frustration"
+      fr: "Frustration"
+      es: "Frustración"
+    seg_7_secondary_label:
+      en: "Interest"
+      fr: "Intérêt"
+      es: "Interés"
+
+    # TERTIARY (draft)
+    seg_0_tertiary_label:
+      en: "Contentment"
+      fr: "Contentement"
+      es: "Contento"
+    seg_1_tertiary_label:
+      en: "Warmth"
+      fr: "Chaleur"
+      es: "Calidez"
+    seg_2_tertiary_label:
+      en: "Unease"
+      fr: "Malaise"
+      es: "Inquietud"
+    seg_3_tertiary_label:
+      en: "Amazement"
+      fr: "Émerveillement"
+      es: "Asombro"
+    seg_4_tertiary_label:
+      en: "Melancholy"
+      fr: "Mélancolie"
+      es: "Melancolía"
+    seg_5_tertiary_label:
+      en: "Aversion"
+      fr: "Aversion"
+      es: "Aversión"
+    seg_6_tertiary_label:
+      en: "Rage"
+      fr: "Rage"
+      es: "Rabia"
+    seg_7_tertiary_label:
+      en: "Eagerness"
+      fr: "Empressement"
+      es: "Entusiasmo"

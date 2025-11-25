@@ -1,0 +1,44 @@
+palette:
+  version: "0.1.0"
+  description: "Color palette for Emotion Wheel segments."
+
+  defaults:
+    fill: "#cccccc"
+    stroke: "#000000"
+    stroke_width: 1.0
+    text_color: "#000000"
+
+  accessibility:
+    auto_text_contrast: true
+    target_contrast_ratio: 4.5
+
+  segments:
+    # PRIMARY
+    seg_0_primary: { fill: "#FFD37F", stroke: "#000000", text_color: "#000000" }
+    seg_1_primary: { fill: "#FFB84D", stroke: "#000000", text_color: "#000000" }
+    seg_2_primary: { fill: "#FF9A3D", stroke: "#000000", text_color: "#000000" }
+    seg_3_primary: { fill: "#FF8542", stroke: "#000000", text_color: "#000000" }
+    seg_4_primary: { fill: "#FF7077", stroke: "#000000", text_color: "#000000" }
+    seg_5_primary: { fill: "#FF8AB3", stroke: "#000000", text_color: "#000000" }
+    seg_6_primary: { fill: "#DDAAFF", stroke: "#000000", text_color: "#000000" }
+    seg_7_primary: { fill: "#9DC6FF", stroke: "#000000", text_color: "#000000" }
+
+    # SECONDARY
+    seg_0_secondary: { fill: "#FFE5B8", stroke: "#000000", text_color: "#000000" }
+    seg_1_secondary: { fill: "#FFD399", stroke: "#000000", text_color: "#000000" }
+    seg_2_secondary: { fill: "#FFB37D", stroke: "#000000", text_color: "#000000" }
+    seg_3_secondary: { fill: "#FFA287", stroke: "#000000", text_color: "#000000" }
+    seg_4_secondary: { fill: "#FF94A8", stroke: "#000000", text_color: "#000000" }
+    seg_5_secondary: { fill: "#FF9ECC", stroke: "#000000", text_color: "#000000" }
+    seg_6_secondary: { fill: "#E5C4FF", stroke: "#000000", text_color: "#000000" }
+    seg_7_secondary: { fill: "#B8D9FF", stroke: "#000000", text_color: "#000000" }
+
+    # TERTIARY
+    seg_0_tertiary: { fill: "#FFF4DD", stroke: "#000000", text_color: "#000000" }
+    seg_1_tertiary: { fill: "#FFE8CC", stroke: "#000000", text_color: "#000000" }
+    seg_2_tertiary: { fill: "#FFD8C2", stroke: "#000000", text_color: "#000000" }
+    seg_3_tertiary: { fill: "#FFC6CC", stroke: "#000000", text_color: "#000000" }
+    seg_4_tertiary: { fill: "#FFBDD5", stroke: "#000000", text_color: "#000000" }
+    seg_5_tertiary: { fill: "#FFC3E6", stroke: "#000000", text_color: "#000000" }
+    seg_6_tertiary: { fill: "#F0DDFF", stroke: "#000000", text_color: "#000000" }
+    seg_7_tertiary: { fill: "#D1E6FF", stroke: "#000000", text_color: "#000000" }

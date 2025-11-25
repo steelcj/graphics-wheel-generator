@@ -1,0 +1,109 @@
+structure:
+  version: "0.1.0"
+  description: "Neutral segment and ring structure for the Emotion Wheel."
+
+  segment_order:
+    count: 8
+    start_angle_degrees: -90
+    direction: "clockwise"
+
+  rings:
+    - ring_key: "primary"
+      role: "core"
+    - ring_key: "secondary"
+      role: "middle"
+    - ring_key: "tertiary"
+      role: "outer"
+
+  segments:
+    - id: "seg_0"
+      segment_index: 0
+      debug_label: "slot_0"
+      rings:
+        primary:
+          slot_id: "seg_0_primary"
+        secondary:
+          slot_id: "seg_0_secondary"
+        tertiary:
+          slot_id: "seg_0_tertiary"
+
+    - id: "seg_1"
+      segment_index: 1
+      debug_label: "slot_1"
+      rings:
+        primary:
+          slot_id: "seg_1_primary"
+        secondary:
+          slot_id: "seg_1_secondary"
+        tertiary:
+          slot_id: "seg_1_tertiary"
+
+    - id: "seg_2"
+      segment_index: 2
+      debug_label: "slot_2"
+      rings:
+        primary:
+          slot_id: "seg_2_primary"
+        secondary:
+          slot_id: "seg_2_secondary"
+        tertiary:
+          slot_id: "seg_2_tertiary"
+
+    - id: "seg_3"
+      segment_index: 3
+      debug_label: "slot_3"
+      rings:
+        primary:
+          slot_id: "seg_3_primary"
+        secondary:
+          slot_id: "seg_3_secondary"
+        tertiary:
+          slot_id: "seg_3_tertiary"
+
+    - id: "seg_4"
+      segment_index: 4
+      debug_label: "slot_4"
+      rings:
+        primary:
+          slot_id: "seg_4_primary"
+        secondary:
+          slot_id: "seg_4_secondary"
+        tertiary:
+          slot_id: "seg_4_tertiary"
+
+    - id: "seg_5"
+      segment_index: 5
+      debug_label: "slot_5"
+      rings:
+        primary:
+          slot_id: "seg_5_primary"
+        secondary:
+          slot_id: "seg_5_secondary"
+        tertiary:
+          slot_id: "seg_5_tertiary"
+
+    - id: "seg_6"
+      segment_index: 6
+      debug_label: "slot_6"
+      rings:
+        primary:
+          slot_id: "seg_6_primary"
+        secondary:
+          slot_id: "seg_6_secondary"
+        tertiary:
+          slot_id: "seg_6_tertiary"
+
+    - id: "seg_7"
+      segment_index: 7
+      debug_label: "slot_7"
+      rings:
+        primary:
+          slot_id: "seg_7_primary"
+        secondary:
+          slot_id: "seg_7_secondary"
+        tertiary:
+          slot_id: "seg_7_tertiary"
+
+  mapping_hints:
+    palette_key_pattern: "seg_{segment_index}_{ring_key}"
+    translation_key_pattern: "seg_{segment_index}_{ring_key}_label"

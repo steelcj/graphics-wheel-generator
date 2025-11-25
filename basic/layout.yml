@@ -1,0 +1,99 @@
+layout:
+  version: "0.1.1"
+  description: "Geometry and text layout for the Emotion Wheel SVG generator."
+
+  canvas:
+    width: 1200
+    height: 1200
+    background_color: "#ffffff"
+    padding:
+      top: 80
+      right: 80
+      bottom: 80
+      left: 80
+
+  center:
+    x: 600
+    y: 600
+
+  segments:
+    count: 8
+    start_angle_degrees: -90
+    direction: "clockwise"
+
+  ring_indexing:
+    strategy: "auto"
+    reserve_center_index: true
+
+  gaps:
+    angle_padding_degrees: 2.0
+    ring_padding_pixels: 4
+
+  text:
+    font_family: "Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+    fallback_font_family: "sans-serif"
+    base_font_size: 20
+    min_readable_font_size: 14
+    default_anchor: "middle"
+    default_dominant_baseline: "middle"
+    allow_wrapping: true
+    max_lines_per_label: 2
+    label_orientation: "horizontal"
+
+  rings:
+    primary:
+      inner_radius: 0
+      outer_radius: 200
+      label_radius: 120
+      font_size: 32
+      font_weight: 700
+      text_transform: "uppercase"
+      max_label_characters: 14
+      label_orientation: "horizontal"
+      stroke_width: 1.5
+      stroke_color: "#000000"
+      corner_rounding:
+        inner_radius: 6
+        outer_radius: 6
+
+    secondary:
+      inner_radius: 210
+      outer_radius: 360
+      label_radius: 285
+      font_size: 22
+      font_weight: 600
+      text_transform: "capitalize"
+      max_label_characters: 18
+      label_orientation: "horizontal"
+      stroke_width: 1.0
+      stroke_color: "#000000"
+      corner_rounding:
+        inner_radius: 4
+        outer_radius: 4
+
+    tertiary:
+      inner_radius: 370
+      outer_radius: 520
+      label_radius: 455
+      font_size: 18
+      font_weight: 500
+      text_transform: "none"
+      max_label_characters: 24
+      label_orientation: "tangent"
+      stroke_width: 0.75
+      stroke_color: "#000000"
+      corner_rounding:
+        inner_radius: 2
+        outer_radius: 2
+
+  debug:
+    show_center_dot: true
+    center_dot_radius: 3
+    center_dot_color: "#000000"
+    show_ring_guides: false
+    ring_guide_color: "#cccccc"
+    ring_guide_stroke_width: 0.5
+    show_segment_axes: false
+    segment_axis_color: "#e0e0e0"
+    segment_axis_stroke_width: 0.5
+
